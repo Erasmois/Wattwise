@@ -34,11 +34,25 @@
             "imageWidth": 76
           }
         }
-      ]
+      ],
+      "@react-native-community/datetimepicker"
     ],
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "655554ba-f191-4900-8461-a8b424a354b7"
+      }
+    },
+    "owner": "olarewajuuu",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/655554ba-f191-4900-8461-a8b424a354b7"
     }
   }
 }
